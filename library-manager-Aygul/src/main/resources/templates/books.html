@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${pageTitle}">Page title</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<div th:replace="~{fragments/layout :: header}"></div>
+
+<main>
+    <h1 th:text="${pageTitle}">Page title</h1>
+
+    <!-- message exists only right after saving -->
+    <div class="success" th:if="${message}" th:text="${message}"></div>
+
+    <p th:if="${books.isEmpty()}">There are no books yet</p>
+
+    <table th:if="${!books.isEmpty()}">
+        <tr>
+            <th>No.</th>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Status</th>
+        </tr>
+        <!-- one row for each book; stat knows the number of the row -->
+        <tr th:each="book, stat : ${books}" th:classappend="${stat.odd} ? 'grey'">
+            <td th:text="${stat.count}">1</td>
+            <td>
+                <a th:href="@{/books/{id}(id=${book.id})}" th:text="${book.title}">Title</a>
+                <span class="badge" th:if="${book.pages > 500}">Long read</span>
+            </td>
+            <td th:text="${book.author}">Author</td>
+            <td>
+                <span th:if="${book.available}">Available</span>
+                <span th:unless="${book.available}">Borrowed</span>
+            </td>
+        </tr>
+    </table>
+</main>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+
+</body>
+</html>

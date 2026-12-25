@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${book.title}">Book</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<div th:replace="~{fragments/layout :: header}"></div>
+
+<main>
+    <h1 th:text="${book.title}">Title</h1>
+
+    <p><b>Book id:</b> <span th:text="${book.id}">1</span></p>
+    <p><b>Title:</b> <span th:text="${book.title}">Title</span></p>
+    <p><b>Author:</b> <span th:text="${book.author}">Author</span></p>
+    <p><b>ISBN:</b> <span th:text="${book.isbn}">0000000000000</span></p>
+    <p><b>Pages:</b> <span th:text="${book.pages}">100</span></p>
+    <p>
+        <b>Status:</b>
+        <span th:if="${book.available}">Available</span>
+        <span th:unless="${book.available}">Borrowed</span>
+    </p>
+
+    <a th:href="@{/books}">All books</a>
+</main>
+
+<div th:replace="~{fragments/layout :: footer}"></div>
+
+</body>
+</html>

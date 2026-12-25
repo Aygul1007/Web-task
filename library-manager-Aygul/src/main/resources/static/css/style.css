@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f4f5fa;
+    color: #2b2d42;
+    font-family: Verdana, sans-serif;
+    font-size: 15px;
+}
+
+/* ----- header and footer ----- */
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 32px;
+    background: #3d3a78;
+    color: white;
+}
+
+header img {
+    height: 44px;
+}
+
+header a {
+    color: white;
+}
+
+.site-name {
+    margin-right: auto;
+    font-size: 20px;
+}
+
+footer {
+    padding: 20px;
+    color: #777;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* ----- white box in the middle ----- */
+
+main {
+    max-width: 800px;
+    margin: 28px auto;
+    padding: 24px 32px;
+    background: white;
+    border-radius: 10px;
+}
+
+main a {
+    color: #3d3a78;
+}
+
+/* ----- table ----- */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    padding: 12px 8px;
+    border-bottom: 3px solid #3d3a78;
+    text-align: left;
+}
+
+td {
+    padding: 12px 8px;
+}
+
+.grey {
+    background: #ececf3;
+}
+
+.badge {
+    margin-left: 6px;
+    padding: 3px 10px;
+    border-radius: 12px;
+    background: #e76f51;
+    color: white;
+    font-size: 12px;
+}
+
+/* ----- form ----- */
+
+.field {
+    margin-bottom: 18px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.field input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b9bace;
+    border-radius: 6px;
+}
+
+button {
+    padding: 11px 28px;
+    border: 0;
+    border-radius: 6px;
+    background: #3d3a78;
+    color: white;
+    cursor: pointer;
+}
+
+/* ----- messages ----- */
+
+.field-error {
+    display: block;
+    margin-top: 5px;
+    color: #c1121f;
+}
+
+.success {
+    margin-bottom: 18px;
+    padding: 12px;
+    border-left: 5px solid #2a9d8f;
+    background: #e3f4f2;
+}
