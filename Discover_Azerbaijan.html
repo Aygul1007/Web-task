@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Azerbaijan</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f8f5ef;
+            color: #304f65;
+        }
+
+        header {
+            height: 210px;
+            text-align: center;
+            color: white;
+            background: linear-gradient(#857267, #c69b75);
+        }
+
+        .mountains {
+            height: 190px;
+            padding-top: 25px;
+            box-sizing: border-box;
+            background: #315063;
+            clip-path: polygon(0 40%, 7% 5%, 23% 60%, 45% 0, 65% 60%, 77% 15%, 100% 65%, 100% 100%, 0 100%);
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-top: 45px;
+        }
+
+        header p { font-size: 14px; }
+
+        nav {
+            background: #192c39;
+            border-top: 5px solid #ef3340;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-size: 12px;
+        }
+
+        main {
+            max-width: 640px;
+            margin: 25px auto;
+        }
+
+        section { margin-bottom: 28px; }
+
+        h2 {
+            font-size: 18px;
+            border-bottom: 2px solid #35b4cc;
+            padding-bottom: 7px;
+        }
+
+        h3 { font-size: 12px; }
+
+        .cards {
+            display: flex;
+            gap: 12px;
+        }
+
+        .destination {
+            flex: 1;
+            background: white;
+            padding: 12px;
+            border: 3px solid;
+            border-radius: 8px;
+            font-size: 11px;
+        }
+
+        .destination h3 { font-size: 12px; }
+        .baku { border-color: #28b0c9; }
+        .sheki { border-color: #d84c5b; border-style: dashed; }
+        .gabala { border-color: #619c45; }
+
+        .destination span {
+            background: #192c39;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 15px;
+            font-size: 9px;
+        }
+
+        .note, .warning {
+            padding: 12px;
+            margin-top: 12px;
+            font-size: 10px;
+        }
+
+        .note {
+            background: #dff6fc;
+            border-left: 4px solid #24b1ca;
+        }
+
+        .warning {
+            background: #fffbc9;
+            border-left: 4px solid #f1df44;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .gallery div {
+            width: 85px;
+            height: 32px;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #333;
+            font-size: 10px;
+            text-align: center;
+        }
+
+        .dotted { border: 3px dotted #619c45; }
+        .dashed { border: 3px dashed #619c45; }
+        .solid { border: 3px solid #619c45; }
+        .double { border: 4px double #619c45; }
+        .groove { border: 4px groove #619c45; }
+        .ridge { border: 4px ridge #619c45; }
+        .inset { border: 4px inset #619c45; }
+        .outset { border: 4px outset #619c45; }
+        .hidden { border: 3px hidden black; }
+        .mix { border: 3px dashed #619c45; }
+
+        .gallery .medium { border: 2px solid #222; }
+        .gallery .thick { border: 4px solid #222; }
+        .gallery .different { border-style: solid; border-width: 2px 5px 7px 10px; }
+        .gallery .fourcolors { border: 2px solid; border-color: #35b4cc #619c45 #d84c5b #f1df44; }
+        .gallery .bottom { border-bottom: 3px solid #d84c5b; }
+
+        .rounded div {
+            border: 2px solid #26343e;
+            height: 32px;
+            border-radius: 5px;
+        }
+
+        .rounded .radius20 { border-radius: 20px; }
+        .rounded .pill { border-radius: 30px; }
+        .rounded .circle {
+            width: 85px;
+            height: 85px;
+            border-radius: 50%;
+        }
+
+        .rounded .leaf {
+            border-color: #619c45;
+            border-radius: 30px 0;
+        }
+
+        .colors {
+            display: flex;
+            gap: 5px;
+            padding: 10px;
+            border: 2px dashed #d7a46e;
+            background: #fff4e8;
+        }
+
+        .colors div {
+            flex: 1;
+            padding: 15px 3px;
+            text-align: center;
+            color: white;
+            font-size: 10px;
+            border-radius: 5px;
+        }
+
+        .tomato { background: tomato; }
+        .hex { background: #0092bc; }
+        .rgb { background: rgb(0, 175, 80); }
+        .hsl { background: hsl(350, 80%, 45%); }
+        .rgba { background: rgba(80, 80, 80, 0.5); }
+        .hsla { background: hsla(220, 70%, 50%, 0.3); }
+
+        .flag { width: 180px; height: 90px; }
+        .flag div { height: 30px; }
+        .flag div:nth-child(1) { background: #00b5e2; }
+        .flag div:nth-child(2) { background: #ef3340; }
+        .flag div:nth-child(3) { background: #509e2f; }
+
+        .backgrounds {
+            display: flex;
+            gap: 8px;
+        }
+
+        .backgrounds div {
+            flex: 1;
+            height: 65px;
+            border: 1px solid #333;
+            border-radius: 4px;
+            padding: 5px;
+            font-size: 10px;
+            font-weight: bold;
+            background-color: #fff5e9;
+        }
+
+        .repeat {
+            background-image: repeating-linear-gradient(45deg, #fff5e9 0 8px, #e4a46b 9px 11px);
+        }
+
+        .repeatx {
+            background-image: repeating-linear-gradient(90deg, #fff5e9 0 10px, #e4a46b 11px 13px);
+        }
+
+        .repeaty {
+            background-image: repeating-linear-gradient(0deg, #fff5e9 0 10px, #e4a46b 11px 13px);
+        }
+
+        .norepeat { background: #fff5e9; }
+        .shorthand { background: #ffd66b; }
+
+        .opacity {
+            display: flex;
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        .opacity div {
+            flex: 1;
+            padding: 12px 5px;
+            background: #ef3340;
+            color: white;
+            font-size: 10px;
+        }
+
+        .opacity div:nth-child(2) { opacity: 0.6; }
+        .opacity div:nth-child(3) { opacity: 0.3; }
+        .opacity div:nth-child(4) { background: rgba(239, 51, 64, 0.3); }
+
+        .external, .internal, .inline {
+            padding: 12px;
+            margin-bottom: 10px;
+            font-size: 10px;
+            border-radius: 6px;
+        }
+
+        .external {
+            background: #dff6fc;
+            border: 2px solid #28b0c9;
+            color: #333;
+        }
+
+        .internal { background: #218653; color: white; }
+
+        .inline {
+            background: #684a91;
+            color: white;
+            border: 2px dotted #f1df44;
+        }
+
+        @media (max-width: 700px) {
+            main { margin: 20px; }
+            .cards { flex-direction: column; }
+            nav a { display: inline-block; margin: 6px; }
+            .colors, .backgrounds { flex-wrap: wrap; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="mountains">
+            <h1>Discover Azerbaijan</h1>
+            <p>The Land of Fire — a CSS travel guide</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#destinations">Destinations</a>
+        <a href="#borders">Border Gallery</a>
+        <a href="#colors">Color Lab</a>
+        <a href="#backgrounds">Background Lab</a>
+        <a href="#howto">How To</a>
+    </nav>
+
+    <main>
+        <section id="destinations">
+            <h2>Top Destinations</h2>
+            <div class="cards">
+                <div class="destination baku">
+                    <h3>Baku</h3>
+                    <p>The capital on the Caspian Sea, famous for the Flame Towers and the Old City.</p>
+                    <span>Capital</span>
+                </div>
+                <div class="destination sheki">
+                    <h3>Sheki</h3>
+                    <p>Home of the Khan's Palace with its beautiful shebeke stained-glass windows.</p>
+                    <span>History</span>
+                </div>
+                <div class="destination gabala">
+                    <h3>Gabala</h3>
+                    <p>Green mountains, lakes and cable cars at the foot of the Greater Caucasus.</p>
+                    <span>Nature</span>
+                </div>
+            </div>
+            <div class="note"><b>Note:</b> Best time to visit is from April to June or September to October.</div>
+            <div class="warning"><b>Warning:</b> Mountain roads can be closed in winter — check before you travel!</div>
+        </section>
+
+        <section id="borders">
+            <h2>Border Style Gallery</h2>
+            <div class="gallery">
+                <div class="dotted">dotted</div>
+                <div class="dashed">dashed</div>
+                <div class="solid">solid</div>
+                <div class="double">double</div>
+                <div class="groove">groove</div>
+                <div class="ridge">ridge</div>
+                <div class="inset">inset</div>
+                <div class="outset">outset</div>
+                <div>none</div>
+                <div class="hidden">hidden</div>
+                <div class="mix">mix</div>
+            </div>
+            <h3>Border Width &amp; Sides</h3>
+            <div class="gallery widths">
+                <div>thin</div>
+                <div class="medium">medium</div>
+                <div class="thick">thick</div>
+                <div class="different">4 different<br>widths</div>
+                <div class="fourcolors">4 different<br>colors</div>
+                <div class="bottom">bottom only</div>
+            </div>
+            <h3>Rounded Borders</h3>
+            <div class="gallery rounded">
+                <div class="radius5">radius 5px</div>
+                <div class="radius20">radius 20px</div>
+                <div class="pill">pill</div>
+                <div class="circle">circle</div>
+                <div class="leaf">leaf</div>
+            </div>
+        </section>
+
+        <section id="colors">
+            <h2>Color Lab</h2>
+            <div class="colors">
+                <div class="tomato">Name<br>tomato</div>
+                <div class="hex">HEX<br>#0092bc</div>
+                <div class="rgb">RGB<br>rgb(0, 175, 80)</div>
+                <div class="hsl">HSL<br>hsl(350, 80%, 45%)</div>
+                <div class="rgba">RGBA<br>alpha 0.5</div>
+                <div class="hsla">HSLA<br>alpha 0.3</div>
+            </div>
+            <h3>Azerbaijan Flag</h3>
+            <div class="flag"><div></div><div></div><div></div></div>
+        </section>
+
+        <section id="backgrounds">
+            <h2>Background Lab</h2>
+            <div class="backgrounds">
+                <div class="repeat">repeat</div>
+                <div class="repeatx">repeat-x</div>
+                <div class="repeaty">repeat-y</div>
+                <div class="norepeat">no-repeat + position</div>
+                <div class="shorthand">shorthand</div>
+            </div>
+            <div class="opacity">
+                <div>opacity 1</div>
+                <div>opacity 0.6</div>
+                <div>opacity 0.3</div>
+                <div>rgba 0.3</div>
+            </div>
+        </section>
+
+        <section id="howto">
+            <h2>Three Ways to Insert CSS</h2>
+            <div class="external">I am styled by the <b>external</b> style sheet.</div>
+            <div class="internal">I am styled by the internal &lt;style&gt; element.</div>
+            <div class="inline">I am styled by an inline style attribute.</div>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lobster+Two|Audiowide|Lora">
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+<style>
+
+body {
+  margin: 0;
+  background-color: #f5ede6;
+  font-family: "Times New Roman", serif;
+  color: #3e2723;
+}
+
+header {
+  background-color: #4e342e;
+  text-align: center;
+  padding: 25px;
+}
+
+header h1 {
+  margin: 0;
+  color: white;
+  font-family: "Lobster Two", cursive;
+  font-size: 60px;
+  font-weight: normal;
+}
+
+header h1 i {
+  color: #ffb74d;
+  font-size: 50px;
+  margin-right: 10px;
+}
+
+header p {
+  margin: 5px 0 0 0;
+  color: #e0cfc8;
+  font-style: italic;
+  font-variant: small-caps;
+  font-size: 20px;
+}
+
+.section {
+  background-color: white;
+  width: 940px;
+  margin: 30px auto;
+  padding: 25px;
+  border: 1px solid #e0d6cf;
+}
+
+.section h2 {
+  font-family: "Lora", serif;
+  font-size: 26px;
+  border-left: 5px solid #f28c0f;
+  padding-left: 10px;
+  margin: 0 0 20px 0;
+}
+
+.font-box {
+  display: inline-block;
+  vertical-align: top;
+  width: 175px;
+  padding: 15px;
+  margin: 0 15px 20px 0;
+  background-color: #fff5db;
+  border: 1px solid #f0dca0;
+}
+
+.font-box small {
+  font-family: "Courier New", monospace;
+  font-size: 12px;
+  color: #8d6e63;
+}
+
+.font-box p {
+  font-size: 22px;
+  margin: 15px 0 0 0;
+}
+
+.serif  { font-family: "Times New Roman", serif; }
+.sans   { font-family: Arial, sans-serif; }
+.mono   { font-family: "Courier New", monospace; }
+.google { font-family: "Audiowide", cursive; font-weight: bold; }
+
+.styles p {
+  font-size: 20px;
+  margin: 8px 0;
+}
+
+.normal    { font-style: normal; }
+.italic    { font-style: italic; }
+.bold      { font-weight: bold; }
+.smallcaps { font-variant: small-caps; }
+
+.menu {
+  width: 500px;
+}
+
+.item {
+  padding: 15px 0;
+  border-bottom: 1px dashed gray;
+  font-family: "Lora", serif;
+  font-size: 22px;
+}
+
+.item i {
+  color: #6d4c41;
+  width: 50px;
+}
+
+.price {
+  float: right;
+  margin-right: 55px;
+  color: #d84a05;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.contact p {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  margin: 15px 0;
+}
+
+.contact p i {
+  color: #f28c0f;
+  width: 35px;
+}
+
+.social a {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  margin-right: 10px;
+  border-radius: 50%;
+  background-color: #4e342e;
+  color: white;
+  text-align: center;
+  font-size: 22px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1><i class="fas fa-coffee"></i> Baku Coffee House</h1>
+  <p>Fresh coffee every morning since 2010</p>
+</header>
+
+<div class="section">
+  <h2>Part 1 — Font Families</h2>
+
+  <div class="font-box serif">
+    <small>"Times New Roman", serif</small>
+    <p>Fresh coffee every morning</p>
+  </div>
+
+  <div class="font-box sans">
+    <small>Arial, sans-serif</small>
+    <p>Fresh coffee every morning</p>
+  </div>
+
+  <div class="font-box mono">
+    <small>"Courier New", monospace</small>
+    <p>Fresh coffee every morning</p>
+  </div>
+
+  <div class="font-box google">
+    <small>Audiowide (Google Font)</small>
+    <p>Fresh coffee every morning</p>
+  </div>
+
+  <div class="styles">
+    <h2>Font Style, Weight &amp; Variant</h2>
+    <p class="normal">font-style: normal — Espresso</p>
+    <p class="italic">font-style: italic — Espresso</p>
+    <p class="bold">font-weight: bold — Espresso</p>
+    <p class="smallcaps">font-variant: small-caps — Espresso</p>
+  </div>
+</div>
+
+<div class="section">
+  <h2>Part 2 — Our Menu</h2>
+
+  <div class="menu">
+    <div class="item"><i class="fas fa-coffee"></i> Cappuccino <span class="price">4.50 &#8380;</span></div>
+    <div class="item"><i class="fas fa-mug-hot"></i> Azerbaijani Tea <span class="price">3.00 &#8380;</span></div>
+    <div class="item"><i class="fas fa-birthday-cake"></i> Cheesecake <span class="price">6.00 &#8380;</span></div>
+    <div class="item"><i class="fas fa-ice-cream"></i> Ice Cream <span class="price">3.50 &#8380;</span></div>
+  </div>
+</div>
+
+<div class="section contact">
+  <h2>Part 3 — Contact Us</h2>
+
+  <p><i class="fas fa-map-marker-alt"></i> 28 Nizami Street, Baku</p>
+  <p><i class="fas fa-phone"></i> +994 12 555 12 12</p>
+  <p><i class="fas fa-envelope"></i> hello@bakucoffee.az</p>
+  <p><i class="far fa-clock"></i> Every day 08:00 – 22:00</p>
+
+  <div class="social">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+    <a href="#"><i class="fab fa-youtube"></i></a>
+  </div>
+</div>
+
+</body>
+</html>

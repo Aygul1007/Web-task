@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+body {
+  background-color: lightgray;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.section {
+  background-color: whitesmoke;
+  width: 800px;
+  padding: 20px;
+  margin: 20px auto;
+  border: 1px solid lightgray;
+}
+
+h2 {
+  border-left: 5px solid darkslategray;
+  padding-left: 10px;
+}
+
+
+.outlines p {
+  display: inline-block;
+  width: 100px;
+  padding: 10px;
+  margin: 15px;
+  text-align: center;
+  background-color: lightgreen;
+  outline-color: green;
+  outline-width: 3px;
+  outline-offset: 3px;
+}
+
+p.dotted { outline-style: dotted; }
+p.dashed { outline-style: dashed; }
+p.solid  { outline-style: solid; }
+p.double { outline-style: double; }
+p.groove { outline-style: groove; }
+p.ridge  { outline-style: ridge; }
+p.inset  { outline-style: inset; }
+p.outset { outline-style: outset; }
+
+
+
+.margin-box {
+  display: inline-block;
+  background-color: orange;
+  padding: 20px;
+}
+
+
+.border-box {
+  background-color: lightgreen;
+  border: 5px solid black;
+  padding: 25px;
+}
+
+
+.content-box {
+  width: 300px;
+  height: 50px;
+  padding-top: 30px;
+  background-color: lightblue;
+  text-align: center;
+}
+
+
+.card {
+  display: inline-block;
+  width: 150px;
+  padding: 25px;
+  margin: 30px;
+  background-color: white;
+  text-align: center;
+  outline-width: 3px;
+  outline-offset: 10px;
+}
+
+.card.green  { outline-style: solid;  outline-color: green; }
+.card.blue   { outline-style: dotted; outline-color: dodgerblue; }
+.card.orange { outline-style: dotted; outline-color: orange; }
+
+.avatar {
+  width: 50px;
+  height: 32px;
+  padding-top: 18px;
+  margin: 0 auto 10px auto;
+  border-radius: 50%;
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+
+.follow {
+  display: inline-block;
+  padding: 5px 20px;
+  background-color: white;
+  border: 1px solid black;
+  outline: 2px solid deeppink;
+  outline-offset: 2px;
+}
+
+</style>
+</head>
+<body>
+
+<h1>CSS Box Model & Outline Workshop</h1>
+
+
+<div class="section">
+  <h2>Part 1 — Outline Styles</h2>
+  <div class="outlines">
+    <p class="dotted">dotted</p>
+    <p class="dashed">dashed</p>
+    <p class="solid">solid</p>
+    <p class="double">double</p>
+    <p class="groove">groove</p>
+    <p class="ridge">ridge</p>
+    <p class="inset">inset</p>
+    <p class="outset">outset</p>
+  </div>
+</div>
+
+
+<div class="section">
+  <h2>Part 2 — Box Model</h2>
+  <div class="margin-box">
+    <div class="border-box">
+      <div class="content-box">Content 300 x 80</div>
+    </div>
+  </div>
+  <p>Total width = 20 + 5 + 25 + 300 + 25 + 5 + 20 = <b>400px</b></p>
+</div>
+
+
+<div class="section">
+  <h2>Part 3 — Team Cards</h2>
+
+  <div class="card green">
+    <div class="avatar">AL</div>
+    <b>Aysel Aliyeva</b>
+    <p><i>Frontend Developer</i></p>
+    <span class="follow">Follow</span>
+  </div>
+
+  <div class="card blue">
+    <div class="avatar">RM</div>
+    <b>Rashad Mammadov</b>
+    <p><i>UI / UX Designer</i></p>
+    <span class="follow">Follow</span>
+  </div>
+
+  <div class="card orange">
+    <div class="avatar">NH</div>
+    <b>Nigar Hasanova</b>
+    <p><i>Backend Developer</i></p>
+    <span class="follow">Follow</span>
+  </div>
+</div>
+
+</body>
+</html>
